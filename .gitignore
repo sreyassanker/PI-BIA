@@ -1,0 +1,36 @@
+# macOS
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+env/
+venv/
+.venv/
+
+# Editors & IDEs
+.vscode/
+.idea/
+
+# Microsoft Word lock files
+~$*.docx
+
+# Submission package (excluded from git repository)
+asr-submission/
+
+# Third-party NASA PDS, ASU JMARS, and CaltechDATA archives (archived on Zenodo; fetched by download_pipeline.py)
+data/raw/mola/megt90n000gb.img
+data/raw/mola/megt90n000gb.lbl
+data/raw/mola/megt90n000eb.img
+data/raw/mola/megt90n000eb.lbl
+data/raw/mola/megt90n180gb.img
+data/raw/mola/megt90n180gb.lbl
+data/raw/odyssey_grs/and_04_000_015.dat
+data/raw/odyssey_grs/and_04_000_015.lbl
+data/raw/tes_timap/
+data/raw/asu_tes/
+data/raw/asu_themis/
+data/raw/piqueux2019/
+data/raw/odyssey_grs/summer_yr01_yr11/
+data/raw/odyssey_grs/avg_neutron_data_cols.fmt

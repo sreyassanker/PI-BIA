@@ -1,0 +1,16 @@
+Analysis,Case,Description,n,ROC_AUC,PR_AUC,Brier,Baseline_ROC_AUC,Model_Minus_Baseline_AUC,Direct_LOOCV_RMSE_m
+d_cav aggregation rule,current_min_ice_max_dry,"shallowest icy crater, deepest dry crater (primary)",107,0.8904538341158059,0.784272590050655,0.13312809877941623,0.6858372456964006,0.20461658841940533,
+d_cav aggregation rule,max_both,deepest crater for both classes,107,0.9327073552425664,0.8436690907114628,0.09713468450212798,0.8002738654147105,0.13243348982785597,
+d_cav aggregation rule,mean_both,mean crater diameter for both classes,107,0.931924882629108,0.8327751771022937,0.10240428401132223,0.7689749608763693,0.1629499217527387,
+d_cav aggregation rule,min_both,shallowest crater for both classes,107,0.8986697965571205,0.792048018477141,0.13164848824788014,0.7126369327073552,0.18603286384976536,
+Simple logistic benchmark,seven_orbital_predictors_only,Same 5-fold split and fold-internal standardization,107,0.832942097026604,0.7328476397501533,0.1554411721714214,,,
+Simple logistic benchmark,seven_orbital_predictors_plus_log_d_cav,Same 5-fold split and fold-internal standardization,107,0.8931924882629108,0.8353494306940735,0.12337689792077997,,,
+Reference-depth sensitivity,"Arcadia, fixed 0.5 m reference (not validation)","The 15 Arcadia labels were observed at different excavation depths. This is a reference-depth sensitivity, not validation of the fixed 0.5 m map.",15,0.33999999999999997,,,,,
+Reference-depth sensitivity,"Arcadia, observed d_cav","The 15 Arcadia labels were observed at different excavation depths. This is a reference-depth sensitivity, not validation of the fixed 0.5 m map.",15,0.8799999999999999,,,,,
+Reference-depth sensitivity,"Non-Arcadia, fixed 0.5 m reference","The 15 Arcadia labels were observed at different excavation depths. This is a reference-depth sensitivity, not validation of the fixed 0.5 m map.",92,0.8942358540454787,,,,,
+Reference-depth sensitivity,"Non-Arcadia, observed d_cav","The 15 Arcadia labels were observed at different excavation depths. This is a reference-depth sensitivity, not validation of the fixed 0.5 m map.",92,0.9386567953463775,,,,,
+tau_exc sweep,tau_exc=0.0,Primary is the first row; larger tau values improve both metrics,107,0.8904538341158059,,0.13312809877941623,,,0.133938339768492
+tau_exc sweep,tau_exc=0.15,Primary is the first row; larger tau values improve both metrics,107,0.892018779342723,,0.13190965524520867,,,0.13006197766504804
+tau_exc sweep,tau_exc=0.3,Primary is the first row; larger tau values improve both metrics,107,0.9025821596244131,,0.12589111080121348,,,0.11439194618219557
+tau_exc sweep,tau_exc=0.45,Primary is the first row; larger tau values improve both metrics,107,0.912754303599374,,0.11923491850948525,,,0.09357260534573117
+tau_exc sweep,tau_exc=0.6,Primary is the first row; larger tau values improve both metrics,107,0.9174491392801252,,0.11668951628951794,,,0.0942511297911989

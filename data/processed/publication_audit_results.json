@@ -1,0 +1,241 @@
+{
+  "metadata": {
+    "description": "Fast post-hoc publication audits. These do not modify the primary model; they quantify interpretation-critical sensitivities.",
+    "primary_fit_kwargs": {
+      "formulation": "joint",
+      "l2_beta": 8.0,
+      "l2_gamma": 8.0,
+      "beta0_prior_sd": 0.8
+    },
+    "n_sites": 109,
+    "n_ice": 38,
+    "n_craters_scored": 107,
+    "combination_rules": "neutral rules aggregate the crater diameters of each site's own ice class; the fitted model is held fixed and only the scoring depth changes"
+  },
+  "d_cav_aggregation_rule_sensitivity": {
+    "current_min_ice_max_dry": {
+      "description": "shallowest icy crater, deepest dry crater (primary)",
+      "ice_median_m": -0.7064588181201663,
+      "dry_median_m": -1.0906441190189327,
+      "model_oof": {
+        "n": 107,
+        "roc_auc": 0.8904538341158059,
+        "pr_auc": 0.784272590050655,
+        "brier": 0.13312809877941623,
+        "log_loss": 0.53656703211515
+      },
+      "d_cav_only_baseline": {
+        "n": 107,
+        "roc_auc": 0.6858372456964006,
+        "pr_auc": 0.5575200895566459
+      },
+      "model_minus_baseline_auc": 0.20461658841940533
+    },
+    "max_both": {
+      "description": "deepest crater for both classes",
+      "ice_median_m": -0.5492121531689474,
+      "dry_median_m": -1.0906441190189327,
+      "model_oof": {
+        "n": 107,
+        "roc_auc": 0.9327073552425664,
+        "pr_auc": 0.8436690907114628,
+        "brier": 0.09713468450212798,
+        "log_loss": 0.31139435741380306
+      },
+      "d_cav_only_baseline": {
+        "n": 107,
+        "roc_auc": 0.8002738654147105,
+        "pr_auc": 0.6585072342669062
+      },
+      "model_minus_baseline_auc": 0.13243348982785597
+    },
+    "mean_both": {
+      "description": "mean crater diameter for both classes",
+      "ice_median_m": -0.6851790109107684,
+      "dry_median_m": -1.0906441190189327,
+      "model_oof": {
+        "n": 107,
+        "roc_auc": 0.931924882629108,
+        "pr_auc": 0.8327751771022937,
+        "brier": 0.10240428401132223,
+        "log_loss": 0.32183882709041345
+      },
+      "d_cav_only_baseline": {
+        "n": 107,
+        "roc_auc": 0.7689749608763693,
+        "pr_auc": 0.6254633693606135
+      },
+      "model_minus_baseline_auc": 0.1629499217527387
+    },
+    "min_both": {
+      "description": "shallowest crater for both classes",
+      "ice_median_m": -0.7064588181201663,
+      "dry_median_m": -1.0906441190189327,
+      "model_oof": {
+        "n": 107,
+        "roc_auc": 0.8986697965571205,
+        "pr_auc": 0.792048018477141,
+        "brier": 0.13164848824788014,
+        "log_loss": 0.5303194943090773
+      },
+      "d_cav_only_baseline": {
+        "n": 107,
+        "roc_auc": 0.7126369327073552,
+        "pr_auc": 0.5825047550798593
+      },
+      "model_minus_baseline_auc": 0.18603286384976536
+    }
+  },
+  "simple_logistic_benchmark": {
+    "seven_orbital_predictors_only": {
+      "n": 107,
+      "roc_auc": 0.832942097026604,
+      "pr_auc": 0.7328476397501533,
+      "brier": 0.1554411721714214,
+      "log_loss": 0.4630052306665296
+    },
+    "seven_orbital_predictors_plus_log_d_cav": {
+      "n": 107,
+      "roc_auc": 0.8931924882629108,
+      "pr_auc": 0.8353494306940735,
+      "brier": 0.12337689792077997,
+      "log_loss": 0.378831256019492
+    }
+  },
+  "arcadia_fixed_depth_reference_check": {
+    "n_arcadia": 15,
+    "n_arcadia_ice": 5,
+    "n_arcadia_dry": 10,
+    "arcadia_fixed_0p5m_auc": 0.33999999999999997,
+    "arcadia_observed_d_cav_auc": 0.8799999999999999,
+    "non_arcadia_fixed_0p5m_auc": 0.8942358540454787,
+    "non_arcadia_observed_d_cav_auc": 0.9386567953463775,
+    "n_non_arcadia": 92,
+    "arcadia_mean_p0p5m_ice": 0.3285394420556341,
+    "arcadia_mean_p0p5m_dry": 0.4569949497597082,
+    "arcadia_median_depth_ice_m": 0.5352403433339923,
+    "arcadia_median_depth_dry_m": 0.45187923952642933,
+    "probability_type": "analytic posterior mean (no Monte Carlo draws)",
+    "warning": "The 15 Arcadia labels were observed at different excavation depths. This is a reference-depth sensitivity, not validation of the fixed 0.5 m map."
+  },
+  "piqueux_latitude_diagnostics": {
+    "n_valid_cells": 1068,
+    "raw_pearson_r": -0.1823547538609659,
+    "raw_pearson_p": 1.9391494918781664e-09,
+    "raw_spearman_rho": -0.17928704978267987,
+    "raw_spearman_p": 3.631552641518557e-09,
+    "within_latitude_pearson_r": 0.14335147341981036,
+    "within_latitude_pearson_p": 2.5562467619497665e-06,
+    "within_latitude_spearman_rho": 0.1684363759931038,
+    "within_latitude_spearman_p": 3.064511890742922e-08,
+    "latitude_row_mean_pearson_r": -0.7912045923817822,
+    "latitude_row_mean_p": 1.4925078246981598e-06,
+    "n_latitude_rows": 26,
+    "latitude_rows_deg": [
+      49.75,
+      49.25,
+      48.75,
+      48.25,
+      47.75,
+      47.25,
+      46.75,
+      46.25,
+      45.75,
+      45.25,
+      44.75,
+      44.25,
+      43.75,
+      43.25,
+      42.75,
+      42.25,
+      41.75,
+      41.25,
+      40.75,
+      40.25,
+      39.75,
+      39.25,
+      38.75,
+      38.25,
+      37.75,
+      37.25
+    ],
+    "interpretation": "The raw negative correlation is dominated by opposing latitudinal profiles. After removing each row mean, the within-latitude correlation is weakly positive. Neither statistic is independent validation."
+  },
+  "buffered_spatial_cv_coverage": {
+    "blocks_5x10deg": {
+      "n_blocks_total": 72,
+      "n_blocks_used": 72,
+      "crater_coverage_pct": 100.0,
+      "auc": 0.8881064162754303,
+      "n_train_after_buffer_min": 100,
+      "n_train_after_buffer_max": 108,
+      "buffer_used_deg_min": 5.0,
+      "buffer_used_deg_max": 5.0,
+      "n_folds_with_reduced_buffer": 0,
+      "source": "ablation_audit_results.json"
+    },
+    "blocks_10x20deg": {
+      "n_blocks_total": 41,
+      "n_blocks_used": 41,
+      "crater_coverage_pct": 100.0,
+      "auc": 0.8834115805946792,
+      "n_train_after_buffer_min": 92,
+      "n_train_after_buffer_max": 108,
+      "buffer_used_deg_min": 5.0,
+      "buffer_used_deg_max": 5.0,
+      "n_folds_with_reduced_buffer": 0,
+      "source": "ablation_audit_results.json"
+    }
+  },
+  "strict_infill_exclusion": {
+    "n_sites": 93,
+    "sigma_D_log": 0.21974431741884345,
+    "cv5_crater_exposure_auc_at_observed_d_cav": 0.9014778325123153,
+    "cv5_crater_exposure_brier_at_observed_d_cav": 0.13870362086114274,
+    "cv5_crater_exposure_auc": 0.9014778325123153,
+    "direct_depth_loocv_rmse_m": 0.14427306672730578,
+    "direct_depth_loocv_r2": 0.6593335878412172,
+    "source": "evaluation_metrics.json:timap_mask_sensitivity"
+  },
+  "direct_anchor_diagnostics": {
+    "n": 6,
+    "in_sample_rmse_m": 0.09968709550026851,
+    "in_sample_r2": 0.8373565137597438,
+    "loocv_rmse_m": 0.133938339768492,
+    "loocv_mae_m": 0.09153332110203156,
+    "loocv_r2": 0.7063915080206218,
+    "source": "evaluation_metrics.json:metrics_PI_BIA.direct_depth_n6"
+  },
+  "occurrence_coefficient_significance": {
+    "z_scores": {
+      "elev_16": -0.26726926324574707,
+      "log_slope_64_blk16": 0.5645653062341445,
+      "cepi": -0.12376548379313444,
+      "tes_ti_night": 0.30423014054817366,
+      "tes_ti_diff": 0.27338929137341933,
+      "tes_albedo": -0.3955095859284925,
+      "tes_tmean": -0.8592623690016911
+    },
+    "beta_se": {
+      "elev_16": 0.3353530367333401,
+      "log_slope_64_blk16": 0.2776601067379496,
+      "cepi": 0.30342695941508946,
+      "tes_ti_night": 0.30702003791670274,
+      "tes_ti_diff": 0.27676320970113244,
+      "tes_albedo": 0.2756703531926996,
+      "tes_tmean": 0.297543269569623
+    },
+    "n_with_abs_z_gt_2": 0,
+    "depth_gamma_se": {
+      "elev_16": 0.13735697756314133,
+      "log_slope_64_blk16": 0.07984728886133233,
+      "cepi": 0.15256672296920393,
+      "tes_ti_night": 0.1178118333833706,
+      "tes_ti_diff": 0.10345620523233952,
+      "tes_albedo": 0.07888060053745562,
+      "tes_tmean": 0.1448027042375925
+    },
+    "n_depth_with_abs_z_gt_2": 5,
+    "source": "evaluation_metrics.json:model_parameters"
+  }
+}

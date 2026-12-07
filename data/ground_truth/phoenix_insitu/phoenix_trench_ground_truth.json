@@ -1,0 +1,19 @@
+{
+  "mission": "Phoenix Mars Lander",
+  "landing_site": "Vastitas Borealis (Green Valley)",
+  "coordinates": {
+    "latitude_deg_N": 68.2188,
+    "longitude_deg_E": 234.2508
+  },
+  "physical_ground_truth": {
+    "ice_table_depth_m": 0.05,
+    "ice_table_depth_cm": 5.0,
+    "ice_table_depth_range_m": "0.03-0.18",
+    "ice_table_depth_range_cm": "3-18",
+    "ice_characteristics": "Pure, dense water ice table excavated in Snow White trench (0.05 m nominal) with site-wide polygon relief variation across trenches spanning 0.03-0.18 m"
+  },
+  "publication": {
+    "citation": "Smith, P.H., et al. (2009), Science, 325, 58-62; Mellon, M.T., et al. (2009), JGR Planets, 114, E00E07, doi:10.1029/2009JE003417"
+  },
+  "role": "Absolute in-situ physical ground-truth anchor"
+}

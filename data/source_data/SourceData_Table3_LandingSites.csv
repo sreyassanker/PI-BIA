@@ -1,0 +1,6 @@
+Rank,Latitude_deg_N,Longitude_deg_E,Elevation_m,Slope_16_deg,Slope_64_Mean_Max_deg,THEMIS_TI_100m_Med_tiu,P_expose_by_0p5m_16_84_pct,P_expose_by_0p5m_p05,D_med_m_16_84,RAI_Score,Primary_Characteristics
+#1,49.656,196.219,-3987,0.095,0.623 / 1.314,214.0,0.790 (0.719–0.860),0.6599,0.203 (0.153-0.269),0.6501,Highest RAI (0.650) among Top-5; smooth northern plain
+#2,49.219,187.969,-4011,0.088,0.679 / 1.570,267.1,0.777 (0.705–0.847),0.6499,0.246 (0.188-0.321),0.6442,Highest THEMIS TI among Top-5 (267.1 tiu)
+#3,48.906,202.281,-3987,0.089,0.761 / 1.525,168.6,0.784 (0.711–0.855),0.6505,0.217 (0.164-0.288),0.6413,0.5 m exposure probability 0.784; north-central plain
+#4,49.031,183.469,-4099,0.165,0.845 / 1.504,185.7,0.776 (0.701–0.850),0.6433,0.255 (0.195-0.334),0.6327,Lowest elevation (-4099 m) among Top-5; depth interval 0.20-0.33 m
+#5,48.719,192.531,-3984,0.149,0.630 / 0.923,239.1,0.772 (0.701–0.843),0.6456,0.253 (0.192-0.333),0.6319,0.5 m exposure probability 0.772; north-central plain

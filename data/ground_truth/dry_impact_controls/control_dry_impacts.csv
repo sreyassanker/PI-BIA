@@ -1,0 +1,72 @@
+site_id,lat,lon,D_nonicy_max_m,d_exc_nonicy_m,D_nonicy_all_m,ice_confirmed,ice_exposure_status,crism_ice,hirise_id,region,in_arcadia_cube,notes,source
+Site N3,40.37,136.58,8.75,0.735,8.75;6,No,No,.,PSP_008015_2205,MC-07 Cebrenia,False,,Dundas et al. (2021) Table S4
+Site N4,37.48,222.26,5.0,0.42,5,No,No,.,PSP_008236_2180,MC-02 Diacria,False,,Dundas et al. (2021) Table S4
+Site N5,38.94,123.71,6.0,0.504,6,No,No,.,PSP_010547_2195,MC-07 Cebrenia,False,,Dundas et al. (2021) Table S4
+Site N7,39.57,190.05,2.5,0.21,2.5,No,No,.,ESP_011428_2200,MC-02 Diacria,True,,Dundas et al. (2021) Table S4
+Site N9,38.43,293.8,2.0,0.168,2,No,No,.,ESP_016501_2185,MC-03 Arcadia,False,,Dundas et al. (2021) Table S4
+Site N11,36.92,148.3,9.0,0.756,9,No,No,.,ESP_017192_2170,MC-07 Cebrenia,False,,Dundas et al. (2021) Table S4
+Site N12,35.52,36.35,6.0,0.504,6;4,No,No,.,ESP_017262_2160,MC-05 Ismenius Lacus,False,,Dundas et al. (2021) Table S4
+Site N13,39.3,293.79,3.0,0.252,3,No,No,.,ESP_017991_2195,MC-03 Arcadia,False,,Dundas et al. (2021) Table S4
+Site N14,38.65,280.24,7.5,0.63,7.5;2.5,No,No,.,ESP_018097_2190,MC-03 Arcadia,False,,Dundas et al. (2021) Table S4
+Site N15,40.34,185.5,3.0,0.252,3,No,No,.,ESP_018707_2205,MC-02 Diacria,True,,Dundas et al. (2021) Table S4
+Site N16,54.77,196.85,2.75,0.231,2.75,No,No,.,ESP_018746_2350,MC-02 Diacria,False,,Dundas et al. (2021) Table S4
+Site N17,46.61,133.71,2.75,0.231,2.75,No,No,.,ESP_018854_2270,MC-07 Cebrenia,False,Near Viking Lander 2.,Dundas et al. (2021) Table S4
+Site N18,36.01,282.01,4.0,0.336,4,No,No,.,ESP_019165_2165,MC-03 Arcadia,False,,Dundas et al. (2021) Table S4
+Site N20,49.35,189.67,1.75,0.147,1.75,No,No,.,ESP_019287_2295,MC-02 Diacria,True,,Dundas et al. (2021) Table S4
+Site N21,40.42,77.6,1.75,0.147,1.75,No,No,.,ESP_019779_2205,MC-06 Casius,False,,Dundas et al. (2021) Table S4
+Site N22,35.32,201.37,6.0,0.504,6,No,No,.,ESP_026038_2155,MC-02 Diacria,False,,Dundas et al. (2021) Table S4
+Site N24,40.9,222.71,3.0,0.252,3,No,No,.,ESP_033606_2210,MC-02 Diacria,False,,Dundas et al. (2021) Table S4
+Site N25,38.68,210.41,4.75,0.399,4.75,No,No,.,ESP_033923_2190,MC-02 Diacria,False,,Dundas et al. (2021) Table S4
+Site N26,45.02,203.23,3.0,0.252,3,No,No,.,ESP_033976_2255,MC-02 Diacria,True,,Dundas et al. (2021) Table S4
+Site N27,46.8,149.51,3.5,0.294,3.5;2.5,No,No,.,ESP_034334_2270,MC-07 Cebrenia,False,,Dundas et al. (2021) Table S4
+Site N28,50.93,221.94,4.75,0.399,4.75,No,No,.,ESP_034595_2315,MC-02 Diacria,False,,Dundas et al. (2021) Table S4
+Site N29,39.12,21.38,5.5,0.462,5.5,No,No,.,ESP_035209_2195,MC-05 Ismenius Lacus,False,,Dundas et al. (2021) Table S4
+Site N30,50.36,232.9,4.0,0.336,4,No,No,.,ESP_035201_2310,MC-02 Diacria,False,,Dundas et al. (2021) Table S4
+Site N31,37.24,36.01,3.0,0.252,3,No,No,.,ESP_035815_2175,MC-05 Ismenius Lacus,False,,Dundas et al. (2021) Table S4
+Site N32,42.06,205.24,2.5,0.21,2.5,No,No,.,ESP_036033_2225,MC-02 Diacria,False,,Dundas et al. (2021) Table S4
+Site N33,41.4,206.81,3.0,0.252,3,No,No,.,ESP_036178_2215,MC-02 Diacria,False,,Dundas et al. (2021) Table S4
+Site N34,44.34,172.3,2.5,0.21,2.5,No,No,.,ESP_036232_2245,MC-07 Cebrenia,False,,Dundas et al. (2021) Table S4
+Site N35,44.75,232.11,4.25,0.357,4.25,No,No,.,ESP_036243_2250,MC-02 Diacria,False,,Dundas et al. (2021) Table S4
+Site N36,55.57,240.52,2.0,0.168,2,No,No,.,ESP_036269_2360,MC-03 Arcadia,False,,Dundas et al. (2021) Table S4
+Site N37,43.13,204.81,2.0,0.168,2,No,No,.,ESP_036600_2235,MC-02 Diacria,True,,Dundas et al. (2021) Table S4
+Site N38,54.36,228.54,2.5,0.21,2.5,No,No,.,ESP_036665_2345,MC-02 Diacria,False,,Dundas et al. (2021) Table S4
+Site N40,42.46,151.01,5.0,0.42,5,No,No,.,ESP_037169_2230,MC-07 Cebrenia,False,,Dundas et al. (2021) Table S4
+Site N42,49.91,270.24,3.5,0.294,3.5,No,No,.,ESP_037336_2300,MC-03 Arcadia,False,,Dundas et al. (2021) Table S4
+Site N43,35.27,191.2,4.5,0.378,4.5,No,No,.,ESP_037761_2155,MC-02 Diacria,False,,Dundas et al. (2021) Table S4
+Site N44,37.39,100.0,5.5,0.462,5.5,No,No,.,ESP_042103_2175,MC-06 Casius,False,,Dundas et al. (2021) Table S4
+Site N45,43.05,164.78,4.0,0.336,4,No,No,.,ESP_043406_2235,MC-07 Cebrenia,False,,Dundas et al. (2021) Table S4
+Site N46,37.17,104.53,4.0,0.336,4,No,No,.,ESP_043606_2175,MC-06 Casius,False,,Dundas et al. (2021) Table S4
+Site N47,43.94,173.75,1.0,0.084,1,No,No,.,ESP_044698_2245,MC-07 Cebrenia,False,,Dundas et al. (2021) Table S4
+Site N48,37.41,56.26,4.25,0.357,4.25,No,No,.,ESP_045098_2175,MC-05 Ismenius Lacus,False,,Dundas et al. (2021) Table S4
+Site N49,39.86,34.53,2.0,0.168,2,No,No,.,ESP_045323_2200,MC-05 Ismenius Lacus,False,,Dundas et al. (2021) Table S4
+Site N50,57.29,255.11,1.75,0.147,1.75,No,No,.,ESP_045328_2375,MC-03 Arcadia,False,,Dundas et al. (2021) Table S4
+Site N52,44.79,147.1,1.5,0.126,1.5,No,No,.,ESP_045543_2250,MC-07 Cebrenia,False,,Dundas et al. (2021) Table S4
+Site N53,39.65,153.35,4.25,0.357,4.25,No,No,.,ESP_045767_2200,MC-07 Cebrenia,False,,Dundas et al. (2021) Table S4
+Site N54,49.56,181.61,2.5,0.21,2.5,No,No,.,ESP_045990_2300,MC-02 Diacria,True,,Dundas et al. (2021) Table S4
+Site N55,46.93,222.26,4.5,0.378,4.5;3;3,No,No,.,ESP_046160_2275,MC-02 Diacria,False,,Dundas et al. (2021) Table S4
+Site N56,45.06,240.58,8.5,0.714,8.5,No,No,.,ESP_046278_2255,MC-03 Arcadia,False,,Dundas et al. (2021) Table S4
+Site N57,35.87,230.87,8.0,0.672,8;7;7,No,No,.,ESP_046463_2160,MC-02 Diacria,False,,Dundas et al. (2021) Table S4
+Site N59,35.38,152.08,2.5,0.21,2.5,No,No,.,ESP_052439_2155,MC-07 Cebrenia,False,,Dundas et al. (2021) Table S4
+Site N60,39.69,164.52,10.0,0.84,10,No,No,.,ESP_052755_2200,MC-07 Cebrenia,False,,Dundas et al. (2021) Table S4
+Site N61,39.14,281.01,4.5,0.378,4.5,No,No,.,ESP_052843_2195,MC-03 Arcadia,False,,Dundas et al. (2021) Table S4
+Site N62,50.61,206.43,4.5,0.378,4.5,No,No,.,ESP_053083_2310,MC-02 Diacria,False,,Dundas et al. (2021) Table S4
+Site N63,36.0,149.58,4.0,0.336,4,No,No,.,ESP_053995_2165,MC-07 Cebrenia,False,,Dundas et al. (2021) Table S4
+Site N64,41.3,199.63,3.5,0.294,3.5,No,No,.,ESP_054125_2215,MC-02 Diacria,True,,Dundas et al. (2021) Table S4
+Site N65,35.59,42.51,17.5,1.47,17.5,No,No,.,ESP_055133_2160,MC-05 Ismenius Lacus,False,,Dundas et al. (2021) Table S4
+Site N66,43.27,183.05,2.75,0.231,2.75,No,No,.,ESP_055286_2235,MC-02 Diacria,True,,Dundas et al. (2021) Table S4
+Site N67,39.99,200.75,5.0,0.42,5,No,No,.,ESP_055470_2205,MC-02 Diacria,True,,Dundas et al. (2021) Table S4
+Site N68,38.05,48.28,7.5,0.63,7.5,No,No,.,ESP_055502_2185,MC-05 Ismenius Lacus,False,,Dundas et al. (2021) Table S4
+Site N69,35.16,228.74,8.25,0.693,8.25,No,No,.,ESP_055535_2155,MC-02 Diacria,False,,Dundas et al. (2021) Table S4
+Site N70,35.74,247.08,4.5,0.378,4.5,No,No,.,ESP_056906_2160,MC-03 Arcadia,False,,Dundas et al. (2021) Table S4
+Site N71,37.88,284.67,4.5,0.378,4.5,No,No,.,ESP_056931_2180,MC-03 Arcadia,False,,Dundas et al. (2021) Table S4
+Site N73,37.62,188.38,7.0,0.588,7,No,No,.,ESP_057660_2180,MC-02 Diacria,True,,Dundas et al. (2021) Table S4
+Site N74,36.25,71.38,5.0,0.42,5,No,No,.,ESP_058205_2165,MC-06 Casius,False,,Dundas et al. (2021) Table S4
+Site N76,38.02,164.01,4.5,0.378,4.5;2.75,No,No,.,ESP_059441_2185,MC-07 Cebrenia,False,,Dundas et al. (2021) Table S4
+Site N81,42.79,238.09,5.0,0.42,5;4,No,No,.,ESP_061812_2230,MC-02 Diacria,False,,Dundas et al. (2021) Table S4
+Site N82,44.46,257.5,3.75,0.315,3.75,No,No,.,ESP_061930_2250,MC-03 Arcadia,False,,Dundas et al. (2021) Table S4
+Site N83,36.92,230.69,4.5,0.378,4.5,No,No,.,ESP_050300_2170,MC-02 Diacria,False,,Dundas et al. (2021) Table S4
+Site N85,41.02,126.3,12.5,1.05,12.5,No,No,.,ESP_019830_2215,MC-07 Cebrenia,False,Many craters; some have flat floors; slight color anomaly in largest.,Dundas et al. (2021) Table S4
+Site N86,37.83,97.11,2.5,0.21,2.5,No,No,.,ESP_063228_2180,MC-06 Casius,False,,Dundas et al. (2021) Table S4
+Site N87,46.83,112.36,3.5,0.294,3.5,No,No,.,ESP_063768_2270,MC-06 Casius,False,,Dundas et al. (2021) Table S4
+Site N88,43.0,215.35,3.5,0.294,3.5,No,No,.,ESP_063817_2235,MC-02 Diacria,False,,Dundas et al. (2021) Table S4
+Site N89,35.74,85.86,2.5,0.21,2.5,No,No,.,ESP_063413_2160,MC-06 Casius,False,Brain terrain,Dundas et al. (2021) Table S4

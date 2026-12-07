@@ -1,0 +1,734 @@
+{
+  "experiment": "Coordinate-Free Joint Censored Mixture Model for Fixed-Depth Exposure (PI-BIA)",
+  "data_sources": "Uniform 64 ppd MGS MOLA MEGDR (R=3,396,000 m), 52-table Odyssey GRS-NS yr01-yr11 Ls=105-180 deg stack, PDS MGS TES TIMAP 20 ppd Day/Night TI, ASU MGS TES 8 ppd Albedo & Annual Mean Temp, ASU 100-m THEMIS TI, Dundas et al. (2021) Table S4 & Table 1, Phoenix in-situ (Smith et al. 2009), and out-of-training Piqueux et al. (2019) MCS/THEMIS 2 ppd grid",
+  "ground_truth_counts": {
+    "total_sites": 109,
+    "ice_positive_total": 38,
+    "ice_impact_craters": 37,
+    "phoenix_in_situ": 1,
+    "dry_non_icy_controls": 71,
+    "direct_depth_measurements": 6,
+    "strict_interval_censored_clusters": 6,
+    "left_censored_icy_craters": 25,
+    "presence_only_uncertain_diam": 1,
+    "right_censored_dry_controls": 71
+  },
+  "features": [
+    "elev_16",
+    "log_slope_64_blk16",
+    "cepi",
+    "tes_ti_night",
+    "tes_ti_diff",
+    "tes_albedo",
+    "tes_tmean"
+  ],
+  "feature_scale_parity_arcadia_n15": {
+    "n_arcadia_benchmarks": 15,
+    "max_abs_diff_elev_16_m": 0.0,
+    "max_abs_diff_log_slope_64_blk16": 4.7145582993124435e-09
+  },
+  "feature_standardization": {
+    "mean": {
+      "elev_16": -2825.4587155963304,
+      "log_slope_64_blk16": 0.5459599512571883,
+      "cepi": 5.827169326466711,
+      "tes_ti_night": 164.90815779816563,
+      "tes_ti_diff": 9.970893504586037,
+      "tes_albedo": 0.23695862866008685,
+      "tes_tmean": 186.8642339786568
+    },
+    "std": {
+      "elev_16": 1741.6804442585212,
+      "log_slope_64_blk16": 0.4447349357925108,
+      "cepi": 1.6518903745728464,
+      "tes_ti_night": 64.37700037878301,
+      "tes_ti_diff": 69.45515808867562,
+      "tes_albedo": 0.029832511760868586,
+      "tes_tmean": 4.329877775496737
+    }
+  },
+  "model_formulation": {
+    "model_id": "joint_censored_full7_l2_8_tau_exc_0",
+    "formulation": "joint",
+    "latent_occurrence_factor": "P_ice(x), not calibrated to natural terrain prevalence",
+    "depth_stage": "log-normal ice-table depth conditional on ice occurrence",
+    "dry_observation_likelihood": "P(no ice | x) + P(ice | x) P(D > d_cav | ice, x)",
+    "dry_censoring": "mixture",
+    "feature_names": [
+      "elev_16",
+      "log_slope_64_blk16",
+      "cepi",
+      "tes_ti_night",
+      "tes_ti_diff",
+      "tes_albedo",
+      "tes_tmean"
+    ],
+    "feature_or_hyperparameter_selection": "none by benchmark-label score; one fixed model and setting used across validation folds",
+    "physical_sign_constraints_primary": false,
+    "fixed_exposure_reference_depths_m": [
+      0.5,
+      1.0
+    ],
+    "case_control_probability_note": "Probabilities are conditional on the curated benchmark sampling frame and are not estimates of natural terrain prevalence.",
+    "validation_note": "CV scores exposure at each held-out crater's observed d_cav. The 0.5 m and 1.0 m maps are scenarios and are not scored against labels observed at varying depths."
+  },
+  "model_specification": {
+    "model_id": "joint_censored_full7_l2_8_tau_exc_0",
+    "fit_kwargs": {
+      "formulation": "joint",
+      "l2_beta": 8.0,
+      "l2_gamma": 8.0,
+      "beta0_prior_sd": 0.8
+    },
+    "features": [
+      "elev_16",
+      "log_slope_64_blk16",
+      "cepi",
+      "tes_ti_night",
+      "tes_ti_diff",
+      "tes_albedo",
+      "tes_tmean"
+    ],
+    "selection_by_benchmark_score": false,
+    "selection_provenance": "Configuration fixed for this study; no dated pre-registration artifact is included in the repository."
+  },
+  "hyperparameters": {
+    "formulation": "joint",
+    "occurrence_l2_beta": 8.0,
+    "l2_gamma": 8.0,
+    "beta0_prior_mean": -0.6250937173149296,
+    "beta0_prior_sd": 0.8,
+    "dry_censoring": "mixture",
+    "tau_exc_crater_scaling": 0.0,
+    "direct_tau_mode": "dundas_combined"
+  },
+  "model_parameters": {
+    "occurrence_beta_standardized": {
+      "elev_16": -0.08962964228112691,
+      "log_slope_64_blk16": 0.15675730634681403,
+      "cepi": -0.03755409629967392,
+      "tes_ti_night": 0.09340460513643169,
+      "tes_ti_diff": 0.07566423218577722,
+      "tes_albedo": -0.10903029455112744,
+      "tes_tmean": -0.2556678427985313
+    },
+    "occurrence_beta_se": {
+      "elev_16": 0.33535024725852014,
+      "log_slope_64_blk16": 0.27765690464395176,
+      "cepi": 0.3034246384760199,
+      "tes_ti_night": 0.3070180698532271,
+      "tes_ti_diff": 0.27676012268392886,
+      "tes_albedo": 0.27566893925061103,
+      "tes_tmean": 0.2975409907571114
+    },
+    "occurrence_beta_z": {
+      "elev_16": -0.26727173459344966,
+      "log_slope_64_blk16": 0.5645719725494631,
+      "cepi": -0.12376745833262935,
+      "tes_ti_night": 0.3042316212237431,
+      "tes_ti_diff": 0.27339282643760354,
+      "tes_albedo": -0.3955117136066165,
+      "tes_tmean": -0.8592693132733366
+    },
+    "occurrence_beta0": 1.1207830855640744,
+    "occurrence_beta0_se": 0.4494093842951983,
+    "log_depth_gamma_standardized": {
+      "elev_16": 0.32073294599896407,
+      "log_slope_64_blk16": -0.22061550537482136,
+      "cepi": 0.4450521628358005,
+      "tes_ti_night": -0.17679913641164308,
+      "tes_ti_diff": -0.010487486299709147,
+      "tes_albedo": 0.1749648565926546,
+      "tes_tmean": 0.3113143224508249
+    },
+    "log_depth_gamma_se": {
+      "elev_16": 0.13735696117909094,
+      "log_slope_64_blk16": 0.07984725002127363,
+      "cepi": 0.1525665627921063,
+      "tes_ti_night": 0.11781189275003566,
+      "tes_ti_diff": 0.10345618273233215,
+      "tes_albedo": 0.0788806099809636,
+      "tes_tmean": 0.1448024976068641
+    },
+    "log_depth_gamma0": -0.7900498082180804,
+    "log_depth_gamma0_se": 0.08655632370246649,
+    "intrinsic_log_depth_sigma_D": 0.24210084887797512,
+    "log_sigma_D_se": 0.3089907250511217,
+    "constrained_vs_unconstrained_max_param_diff": 6.041302278436689e-07,
+    "optimizer_diagnostics": {
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "nit": 58,
+      "nfev": 1224,
+      "max_grad_inf": 2.3447910162263202e-05
+    },
+    "constraint_activity": [
+      {
+        "param": "beta_elev_16",
+        "value": -0.08962964228112691,
+        "bound": "unconstrained",
+        "active_at_map": false,
+        "excluded_by_stability_screen": false
+      },
+      {
+        "param": "beta_log_slope_64_blk16",
+        "value": 0.15675730634681403,
+        "bound": "unconstrained",
+        "active_at_map": false,
+        "excluded_by_stability_screen": false
+      },
+      {
+        "param": "beta_cepi",
+        "value": -0.03755409629967392,
+        "bound": "unconstrained",
+        "active_at_map": false,
+        "excluded_by_stability_screen": false
+      },
+      {
+        "param": "beta_tes_ti_night",
+        "value": 0.09340460513643169,
+        "bound": "unconstrained",
+        "active_at_map": false,
+        "excluded_by_stability_screen": false
+      },
+      {
+        "param": "beta_tes_ti_diff",
+        "value": 0.07566423218577722,
+        "bound": "unconstrained",
+        "active_at_map": false,
+        "excluded_by_stability_screen": false
+      },
+      {
+        "param": "beta_tes_albedo",
+        "value": -0.10903029455112744,
+        "bound": "unconstrained",
+        "active_at_map": false,
+        "excluded_by_stability_screen": false
+      },
+      {
+        "param": "beta_tes_tmean",
+        "value": -0.2556678427985313,
+        "bound": "unconstrained",
+        "active_at_map": false,
+        "excluded_by_stability_screen": false
+      },
+      {
+        "param": "beta_0",
+        "value": 1.1207830855640744,
+        "bound": "unconstrained",
+        "active_at_map": false,
+        "excluded_by_stability_screen": false
+      },
+      {
+        "param": "gamma_elev_16",
+        "value": 0.32073294599896407,
+        "bound": "unconstrained",
+        "active_at_map": false,
+        "excluded_by_stability_screen": false
+      },
+      {
+        "param": "gamma_log_slope_64_blk16",
+        "value": -0.22061550537482136,
+        "bound": "unconstrained",
+        "active_at_map": false,
+        "excluded_by_stability_screen": false
+      },
+      {
+        "param": "gamma_cepi",
+        "value": 0.4450521628358005,
+        "bound": "unconstrained",
+        "active_at_map": false,
+        "excluded_by_stability_screen": false
+      },
+      {
+        "param": "gamma_tes_ti_night",
+        "value": -0.17679913641164308,
+        "bound": "unconstrained",
+        "active_at_map": false,
+        "excluded_by_stability_screen": false
+      },
+      {
+        "param": "gamma_tes_ti_diff",
+        "value": -0.010487486299709147,
+        "bound": "unconstrained",
+        "active_at_map": false,
+        "excluded_by_stability_screen": false
+      },
+      {
+        "param": "gamma_tes_albedo",
+        "value": 0.1749648565926546,
+        "bound": "unconstrained",
+        "active_at_map": false,
+        "excluded_by_stability_screen": false
+      },
+      {
+        "param": "gamma_tes_tmean",
+        "value": 0.3113143224508249,
+        "bound": "unconstrained",
+        "active_at_map": false,
+        "excluded_by_stability_screen": false
+      },
+      {
+        "param": "gamma_0",
+        "value": -0.7900498082180804,
+        "bound": "unconstrained",
+        "active_at_map": false,
+        "excluded_by_stability_screen": false
+      },
+      {
+        "param": "log_sigma_D",
+        "value": -1.4184009087329326,
+        "bound": "[ln(0.08), ln(2.0)]",
+        "active_at_map": false,
+        "excluded_by_stability_screen": false
+      }
+    ],
+    "laplace_hessian": {
+      "min_eigenvalue": 4.308859385869,
+      "max_eigenvalue": 545.2653206287525,
+      "condition_number": 126.54516469415601,
+      "condition_number_active_block": 126.54516469415601,
+      "n_active_parameters": 17,
+      "n_structural_zero_parameters": 0,
+      "strictly_positive_definite": true
+    }
+  },
+  "metrics_PI_BIA": {
+    "primary_estimand": "crater exposure at observed excavation depth d_cav",
+    "primary_estimand_validation": {
+      "n": 107,
+      "n_pos": 36,
+      "n_neg": 71,
+      "roc_auc": 0.8904538341158059,
+      "pr_auc": 0.784272590050655,
+      "accuracy": 0.8504672897196262,
+      "f1": 0.7575757575757576,
+      "brier": 0.13312810942026204,
+      "brier_skill_score": 0.4036839887509467,
+      "log_loss": 0.5365668240181881,
+      "quantile_ece_10bin": 0.09918534069143274
+    },
+    "crater_exposure_in_sample_descriptive": {
+      "n": 107,
+      "n_pos": 36,
+      "n_neg": 71,
+      "roc_auc": 0.9307511737089202,
+      "pr_auc": 0.87075603375264,
+      "accuracy": 0.8598130841121495,
+      "f1": 0.7761194029850746,
+      "brier": 0.11075129813735485,
+      "brier_skill_score": 0.5039156446108859,
+      "log_loss": 0.33290035109585925,
+      "quantile_ece_10bin": 0.057728808244091497
+    },
+    "crater_conditioned_exposure_5fold_cv_folds": {
+      "fold_mean_auc": 0.8954535147392291,
+      "fold_std_auc": 0.027255641573503894,
+      "fold_mean_f1": 0.7511860688331277,
+      "fold_std_f1": 0.05215392399150339,
+      "fold_mean_brier": 0.13312010048521875,
+      "fold_std_brier": 0.010919868742582068,
+      "per_fold_auc": [
+        0.8673469387755102,
+        0.9285714285714286,
+        0.8749999999999999,
+        0.8777777777777778,
+        0.9285714285714286
+      ]
+    },
+    "d_cav_only_baseline_crater_subset": {
+      "n": 107,
+      "n_pos": 36,
+      "n_neg": 71,
+      "roc_auc": 0.6858372456964006,
+      "pr_auc": 0.5575200895566459
+    },
+    "orbital_feature_gain_over_d_cav": {
+      "conditioned_auc_minus_d_cav_only_auc": 0.20461658841940533,
+      "conditioned_pr_auc_minus_d_cav_only_pr_auc": 0.22675250049400908
+    },
+    "crater_exposure_at_observed_d_cav_in_sample": {
+      "n": 107,
+      "n_pos": 36,
+      "n_neg": 71,
+      "roc_auc": 0.9307511737089202,
+      "pr_auc": 0.87075603375264,
+      "accuracy": 0.8598130841121495,
+      "f1": 0.7761194029850746,
+      "brier": 0.11075129813735485,
+      "brier_skill_score": 0.5039156446108859,
+      "log_loss": 0.33290035109585925,
+      "quantile_ece_10bin": 0.057728808244091497
+    },
+    "crater_exposure_at_observed_d_cav_5fold_cv_pooled": {
+      "n": 107,
+      "n_pos": 36,
+      "n_neg": 71,
+      "roc_auc": 0.8904538341158059,
+      "pr_auc": 0.784272590050655,
+      "accuracy": 0.8504672897196262,
+      "f1": 0.7575757575757576,
+      "brier": 0.13312810942026204,
+      "brier_skill_score": 0.4036839887509467,
+      "log_loss": 0.5365668240181881,
+      "quantile_ece_10bin": 0.09918534069143274
+    },
+    "crater_exposure_at_observed_d_cav_5fold_cv_folds": {
+      "fold_mean_auc": 0.8954535147392291,
+      "fold_std_auc": 0.027255641573503894,
+      "fold_mean_f1": 0.7511860688331277,
+      "fold_std_f1": 0.05215392399150339,
+      "fold_mean_brier": 0.13312010048521875,
+      "per_fold_auc": [
+        0.8673469387755102,
+        0.9285714285714286,
+        0.8749999999999999,
+        0.8777777777777778,
+        0.9285714285714286
+      ]
+    },
+    "direct_depth_n6": {
+      "in_sample_rmse_m": 0.09968712734598895,
+      "in_sample_mae_m": 0.06729741750031702,
+      "in_sample_r2": 0.8373564098445923,
+      "loocv_rmse_m": 0.13393836670094209,
+      "loocv_mae_m": 0.09153333512078134,
+      "loocv_r2": 0.7063913899424545,
+      "loocv_log_rmse": 0.27774777441414067,
+      "site_predictions": [
+        {
+          "site_id": "Site 1",
+          "measured_m": 0.42,
+          "range_m": [
+            0.28,
+            0.58
+          ],
+          "pred_in_sample_m": 0.4184767888300452,
+          "pred_loocv_m": 0.4201172414415689
+        },
+        {
+          "site_id": "Site 7",
+          "measured_m": 0.47,
+          "range_m": [
+            0.26,
+            0.55
+          ],
+          "pred_in_sample_m": 0.40177930271808865,
+          "pred_loocv_m": 0.37655079631490945
+        },
+        {
+          "site_id": "Site 11",
+          "measured_m": 0.42,
+          "range_m": [
+            0.32,
+            0.62
+          ],
+          "pred_in_sample_m": 0.41324288290338845,
+          "pred_loocv_m": 0.4093671273720064
+        },
+        {
+          "site_id": "Site 18",
+          "measured_m": 0.9,
+          "range_m": [
+            0.69,
+            1.1
+          ],
+          "pred_in_sample_m": 0.7100207353208837,
+          "pred_loocv_m": 0.6738672916040888
+        },
+        {
+          "site_id": "Site 48",
+          "measured_m": 0.5,
+          "range_m": [
+            0.4,
+            0.6
+          ],
+          "pred_in_sample_m": 0.36277401601175124,
+          "pred_loocv_m": 0.28170028328692737
+        },
+        {
+          "site_id": "Phoenix",
+          "measured_m": 0.05,
+          "range_m": [
+            0.03,
+            0.18
+          ],
+          "pred_in_sample_m": 0.050078230786059455,
+          "pred_loocv_m": 0.050568267861051126
+        }
+      ]
+    },
+    "censoring_bound_violations": {
+      "definition": "Fraction of censored sites whose posterior median depth lies on the wrong side of the observed bound (icy: D_med > d_exc_icy; dry: D_med < d_cav). Lower is better. The 1-sigma rates use the 16th (icy) / 84th (dry) percentile instead of the median.",
+      "n_icy_upper_bounds": 36,
+      "icy_median_violation_rate": 0.25,
+      "icy_1sigma_lower_violation_rate": 0.027777777777777776,
+      "n_dry_lower_bounds": 71,
+      "dry_median_violation_rate": 0.11267605633802817,
+      "dry_1sigma_upper_violation_rate": 0.056338028169014086,
+      "n_strict_interval_clusters": 6,
+      "strict_interval_median_inside_rate": 0.3333333333333333
+    }
+  },
+  "timap_mask_sensitivity": {
+    "site_flags_N109": {
+      "night_infill_mask0": 7,
+      "day_infill_mask0": 10,
+      "night_outside_pds_5_5000_tiu": 0,
+      "day_outside_pds_5_5000_tiu": 0,
+      "unique_flagged_sites": 16,
+      "clean_sites_remaining": 93
+    },
+    "max_param_abs_diff_masked_vs_unmasked": 0.0,
+    "masked_and_imputed_primary": {
+      "n_sites": 109,
+      "sigma_D_log": 0.24210084887797512,
+      "cv5_crater_exposure_auc_at_observed_d_cav": 0.8904538341158059,
+      "cv5_crater_exposure_brier_at_observed_d_cav": 0.13312810942026204,
+      "cv5_crater_exposure_auc": 0.8904538341158059,
+      "direct_depth_loocv_rmse_m": 0.13393836670094209,
+      "direct_depth_loocv_r2": 0.7063913899424545
+    },
+    "unmasked_raw_timap": {
+      "n_sites": 109,
+      "sigma_D_log": 0.24210084887797512,
+      "cv5_crater_exposure_auc_at_observed_d_cav": 0.8904538341158059,
+      "cv5_crater_exposure_brier_at_observed_d_cav": 0.13312810942026204,
+      "cv5_crater_exposure_auc": 0.8904538341158059,
+      "direct_depth_loocv_rmse_m": 0.13393836670094209,
+      "direct_depth_loocv_r2": 0.7063913899424545
+    },
+    "strict_infill_excluded": {
+      "n_sites": 93,
+      "sigma_D_log": 0.21974432773805277,
+      "cv5_crater_exposure_auc_at_observed_d_cav": 0.9014778325123153,
+      "cv5_crater_exposure_brier_at_observed_d_cav": 0.1387036276625593,
+      "cv5_crater_exposure_auc": 0.9014778325123153,
+      "direct_depth_loocv_rmse_m": 0.1442730722893073,
+      "direct_depth_loocv_r2": 0.6593335615745386
+    }
+  },
+  "arcadia_16ppd_grid_summary": {
+    "shape": [
+      208,
+      400
+    ],
+    "primary_map_estimand": "benchmark-frame probability of exposure by excavation depth 0.5 m",
+    "exposure_probability_0p5m_range": [
+      0.008655010999745087,
+      0.8349141753592733
+    ],
+    "exposure_probability_0p5m_median": 0.4946400152288172,
+    "exposure_probability_0p5m_sigma_range": [
+      0.01793758319248111,
+      0.41552725414141595
+    ],
+    "exposure_probability_0p5m_sigma_median": 0.12341321835285932,
+    "exposure_probability_0p5m_p05_range": [
+      1.8058884483326819e-31,
+      0.6661275295239083
+    ],
+    "exposure_probability_0p5m_p16_p84_median_width": 0.24675068869561478,
+    "exposure_probability_1p0m_range": [
+      0.23200591598360887,
+      0.8352845910891573
+    ],
+    "latent_occurrence_probability_range_diagnostic": [
+      0.6195769515627267,
+      0.9040682309100333
+    ],
+    "depth_median_m_range": [
+      0.06578611572760472,
+      1.11308376956598
+    ],
+    "depth_median_m_p05_p95": [
+      0.25261995801681414,
+      0.6547184580544734
+    ],
+    "depth_median_m_median": 0.43093189962692857,
+    "depth_epist_unc_median_m": 0.0678578057994617,
+    "depth_pred_unc_median_m": 0.12826083113268683,
+    "rai_range": [
+      0.0,
+      0.653580802543819
+    ],
+    "rai_median": 0.22639574975298457,
+    "grs_sepi_mean_var_share_latent_occurrence": 4.780752613935155e-05,
+    "grs_sepi_mean_var_share_logdepth": 0.09442213278974769
+  },
+  "external_validation_piqueux2019_arcadia": {
+    "n_total_cells": 1300,
+    "n_valid_cells": 1068,
+    "coverage_frac": 0.8215384615384616,
+    "piqueux_median_m": 0.2947296202,
+    "piqueux_range_m": [
+      0.04702020809,
+      0.8000000119
+    ],
+    "pibia_2ppd_median_m": 0.4067629660475258,
+    "pibia_2ppd_range_m": [
+      0.21190767929747834,
+      0.7040225315826109
+    ],
+    "pearson_r": -0.18235476969074293,
+    "pearson_p": 1.9391431596455022e-09,
+    "spearman_rho": -0.17928704978267987,
+    "spearman_p": 3.6315526415185825e-09,
+    "rmse_m": 0.215083283452559,
+    "mae_m": 0.1753295872206096,
+    "bias_m": 0.10231925734235532
+  },
+  "top_landing_sites_arcadia": [
+    {
+      "rank": 1,
+      "lat": 49.656,
+      "lon": 196.219,
+      "elevation_m": -3987,
+      "slope_16_deg": 0.095,
+      "slope_64_mean_deg": 0.623,
+      "slope_64_max_deg": 1.314,
+      "slope_deg": 0.095,
+      "themis_ti_100m_64ppd_med_tiu": 214.0,
+      "themis_ti_100m_64ppd_mean_tiu": 213.9,
+      "themis_ti_100m_16ppd_tiu": 213.9,
+      "predicted_exposure_probability_at_0p5m": 0.7905,
+      "exposure_probability_sigma_at_0p5m": 0.0697,
+      "exposure_probability_p05_at_0p5m": 0.6599,
+      "exposure_probability_p16_at_0p5m": 0.7191,
+      "exposure_probability_p84_at_0p5m": 0.8603,
+      "exposure_probability_lcb95_at_0p5m": 0.6599,
+      "predicted_exposure_probability_at_1p0m": 0.7958,
+      "exposure_probability_sigma_at_1p0m": 0.0707,
+      "predicted_ice_prob": 0.8045,
+      "epistemic_uncertainty": 0.0708,
+      "predicted_ice_depth_m": 0.203,
+      "predicted_ice_depth_p16_m": 0.153,
+      "predicted_ice_depth_p84_m": 0.269,
+      "depth_epistemic_unc_m": 0.03,
+      "depth_uncertainty_m": 0.058,
+      "depth_ucb_m": 0.235,
+      "RAI_score": 0.6501
+    },
+    {
+      "rank": 2,
+      "lat": 49.219,
+      "lon": 187.969,
+      "elevation_m": -4011,
+      "slope_16_deg": 0.088,
+      "slope_64_mean_deg": 0.679,
+      "slope_64_max_deg": 1.57,
+      "slope_deg": 0.088,
+      "themis_ti_100m_64ppd_med_tiu": 267.1,
+      "themis_ti_100m_64ppd_mean_tiu": 270.9,
+      "themis_ti_100m_16ppd_tiu": 270.9,
+      "predicted_exposure_probability_at_0p5m": 0.7772,
+      "exposure_probability_sigma_at_0p5m": 0.0692,
+      "exposure_probability_p05_at_0p5m": 0.6499,
+      "exposure_probability_p16_at_0p5m": 0.705,
+      "exposure_probability_p84_at_0p5m": 0.847,
+      "exposure_probability_lcb95_at_0p5m": 0.6499,
+      "predicted_exposure_probability_at_1p0m": 0.7891,
+      "exposure_probability_sigma_at_1p0m": 0.0698,
+      "predicted_ice_prob": 0.7979,
+      "epistemic_uncertainty": 0.07,
+      "predicted_ice_depth_m": 0.246,
+      "predicted_ice_depth_p16_m": 0.188,
+      "predicted_ice_depth_p84_m": 0.321,
+      "depth_epistemic_unc_m": 0.028,
+      "depth_uncertainty_m": 0.066,
+      "depth_ucb_m": 0.275,
+      "RAI_score": 0.6442
+    },
+    {
+      "rank": 3,
+      "lat": 48.906,
+      "lon": 202.281,
+      "elevation_m": -3987,
+      "slope_16_deg": 0.089,
+      "slope_64_mean_deg": 0.761,
+      "slope_64_max_deg": 1.525,
+      "slope_deg": 0.089,
+      "themis_ti_100m_64ppd_med_tiu": 168.6,
+      "themis_ti_100m_64ppd_mean_tiu": 169.3,
+      "themis_ti_100m_16ppd_tiu": 169.3,
+      "predicted_exposure_probability_at_0p5m": 0.7841,
+      "exposure_probability_sigma_at_0p5m": 0.0731,
+      "exposure_probability_p05_at_0p5m": 0.6505,
+      "exposure_probability_p16_at_0p5m": 0.7109,
+      "exposure_probability_p84_at_0p5m": 0.8548,
+      "exposure_probability_lcb95_at_0p5m": 0.6505,
+      "predicted_exposure_probability_at_1p0m": 0.7916,
+      "exposure_probability_sigma_at_1p0m": 0.0746,
+      "predicted_ice_prob": 0.8022,
+      "epistemic_uncertainty": 0.0747,
+      "predicted_ice_depth_m": 0.217,
+      "predicted_ice_depth_p16_m": 0.164,
+      "predicted_ice_depth_p84_m": 0.288,
+      "depth_epistemic_unc_m": 0.031,
+      "depth_uncertainty_m": 0.062,
+      "depth_ucb_m": 0.251,
+      "RAI_score": 0.6413
+    },
+    {
+      "rank": 4,
+      "lat": 49.031,
+      "lon": 183.469,
+      "elevation_m": -4099,
+      "slope_16_deg": 0.165,
+      "slope_64_mean_deg": 0.845,
+      "slope_64_max_deg": 1.504,
+      "slope_deg": 0.165,
+      "themis_ti_100m_64ppd_med_tiu": 185.7,
+      "themis_ti_100m_64ppd_mean_tiu": 191.7,
+      "themis_ti_100m_16ppd_tiu": 191.7,
+      "predicted_exposure_probability_at_0p5m": 0.7765,
+      "exposure_probability_sigma_at_0p5m": 0.0731,
+      "exposure_probability_p05_at_0p5m": 0.6433,
+      "exposure_probability_p16_at_0p5m": 0.7011,
+      "exposure_probability_p84_at_0p5m": 0.8497,
+      "exposure_probability_lcb95_at_0p5m": 0.6433,
+      "predicted_exposure_probability_at_1p0m": 0.7911,
+      "exposure_probability_sigma_at_1p0m": 0.0731,
+      "predicted_ice_prob": 0.8007,
+      "epistemic_uncertainty": 0.0732,
+      "predicted_ice_depth_m": 0.255,
+      "predicted_ice_depth_p16_m": 0.195,
+      "predicted_ice_depth_p84_m": 0.334,
+      "depth_epistemic_unc_m": 0.03,
+      "depth_uncertainty_m": 0.069,
+      "depth_ucb_m": 0.287,
+      "RAI_score": 0.6327
+    },
+    {
+      "rank": 5,
+      "lat": 48.719,
+      "lon": 192.531,
+      "elevation_m": -3984,
+      "slope_16_deg": 0.149,
+      "slope_64_mean_deg": 0.63,
+      "slope_64_max_deg": 0.923,
+      "slope_deg": 0.149,
+      "themis_ti_100m_64ppd_med_tiu": 239.1,
+      "themis_ti_100m_64ppd_mean_tiu": 241.3,
+      "themis_ti_100m_16ppd_tiu": 241.3,
+      "predicted_exposure_probability_at_0p5m": 0.7721,
+      "exposure_probability_sigma_at_0p5m": 0.0712,
+      "exposure_probability_p05_at_0p5m": 0.6456,
+      "exposure_probability_p16_at_0p5m": 0.7012,
+      "exposure_probability_p84_at_0p5m": 0.8427,
+      "exposure_probability_lcb95_at_0p5m": 0.6456,
+      "predicted_exposure_probability_at_1p0m": 0.7874,
+      "exposure_probability_sigma_at_1p0m": 0.0718,
+      "predicted_ice_prob": 0.7976,
+      "epistemic_uncertainty": 0.072,
+      "predicted_ice_depth_m": 0.253,
+      "predicted_ice_depth_p16_m": 0.192,
+      "predicted_ice_depth_p84_m": 0.333,
+      "depth_epistemic_unc_m": 0.033,
+      "depth_uncertainty_m": 0.07,
+      "depth_ucb_m": 0.287,
+      "RAI_score": 0.6319
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+site_id,lat,lon,D_icy_min_m,d_exc_icy_m,D_icy_all_m,D_nonicy_max_m,d_exc_nonicy_m,D_nonicy_all_m,direct_depth_m,direct_depth_range,direct_depth_N,ice_confirmed,ice_exposure_status,crism_ice,hirise_id,region,in_arcadia_cube,notes,source
+Site 1,46.35,176.89,3.75,0.315,4;3.75,4.5,0.378,4.5,0.42,0.28-0.58,6,Yes,Yes,n,PSP_009978_2265,MC-07 Cebrenia,False,,Dundas et al. (2021) Table S4; Dundas et al. (2021) Table 1
+Site 2,43.3,164.21,6.0,0.504,6,2.5,0.21,2.5,,,,Yes,Yes,n,PSP_010084_2235,MC-07 Cebrenia,False,,Dundas et al. (2021) Table S4
+Site 3,55.58,150.6,1.0,0.084,8;4.5;3.5;3;3;3;1,,,,,,,Yes,Yes,y,PSP_010625_2360,MC-07 Cebrenia,False,,Dundas et al. (2021) Table S4
+Site 4,45.07,164.7,4.5,0.378,4.5,4.0,0.336,4,,,,Yes,Yes,n,PSP_010585_2255,MC-07 Cebrenia,False,,Dundas et al. (2021) Table S4
+Site 5,46.18,188.5,12.0,1.008,12,,,,,,,Yes,Yes,n,PSP_010861_2265,MC-02 Diacria,True,,Dundas et al. (2021) Table S4
+Site 6,50.67,278.4,5.75,0.483,5.75,,,,,,,Yes,Yes (CTX),n,ESP_015908_2310,MC-03 Arcadia,False,,Dundas et al. (2021) Table S4; Dundas et al. (2014) Table 1 (CTX discovery)
+Site 7,44.22,164.2,10.75,0.903,24;10.75,7.0,0.588,7;6;6;5.5,0.47,0.26-0.55,5,Yes,Yes,y,ESP_016954_2245,MC-07 Cebrenia,False,,Dundas et al. (2021) Table S4; Dundas et al. (2021) Table 1
+Site 8,44.35,152.92,4.25,0.357,6.75;4.25,,,,,,,Yes,Yes,n,ESP_016994_2245,MC-07 Cebrenia,False,,Dundas et al. (2021) Table S4
+Site 9,63.92,44.88,20.0,1.68,20,,,,,,,Yes,Yes,y,ESP_017868_2440,MC-05 Ismenius Lacus,False,,Dundas et al. (2021) Table S4
+Site 10,53.27,46.26,9.0,0.756,9,,,,,,,Yes,Yes,n,ESP_017789_2335,MC-05 Ismenius Lacus,False,,Dundas et al. (2021) Table S4
+Site 11,50.51,265.2,3.75,0.315,14.75;7;3.75,5.0,0.42,5,0.42,0.32-0.62,3,Yes,Yes,n,ESP_017926_2310,MC-03 Arcadia,False,,Dundas et al. (2021) Table S4; Dundas et al. (2021) Table 1
+Site 12,64.29,231.5,4.0,0.336,4,,,,,,,Yes,Yes,n,ESP_018125_2445,MC-02 Diacria,False,,Dundas et al. (2021) Table S4
+Site 13,60.99,238.72,3.25,0.273,4.5;3.25;3.25,,,,,,,Yes,Yes,n,ESP_018573_2415,MC-02 Diacria,False,,Dundas et al. (2021) Table S4
+Site 14,43.9,204.35,12.75,1.071,12.75,,,,,,,Yes,Yes,y,ESP_025840_2240,MC-02 Diacria,True,,Dundas et al. (2021) Table S4
+Site 15,50.78,208.76,5.75,0.483,5.75,,,,,,,Yes,Yes,n,ESP_025642_2310,MC-02 Diacria,False,,Dundas et al. (2021) Table S4
+Site 16,50.37,219.71,4.0,0.336,5.5;4,2.0,0.168,2,,,,Yes,Yes,n,ESP_026802_2305,MC-02 Diacria,False,,Dundas et al. (2021) Table S4
+Site 17,52.01,214.7,3.75,0.315,8;5.75;3.75,4.75,0.399,4.75;3.5,,,,Yes,Yes,n,ESP_027000_2325,MC-02 Diacria,False,,Dundas et al. (2021) Table S4
+Site 18,39.11,190.25,7.5,0.63,12;11.5;8.5;8;7.5,8.5,0.714,8.5;6.25;5,0.9,0.69-1.1,2,Yes,Yes,n,ESP_029256_2195,MC-02 Diacria,True,,Dundas et al. (2021) Table S4; Dundas et al. (2021) Table 1
+Site 21,68.54,358.53,2.5,0.21,4.25;2.5,,,,,,,Yes,Yes,x,ESP_033825_2490,MC-01 Mare Boreum,False,,Dundas et al. (2021) Table S4
+Site 22,65.06,220.5,3.25,0.273,4.5;3.75;3.25,,,,,,,Yes,Yes,x,ESP_036085_2455,MC-01 Mare Boreum,False,,Dundas et al. (2021) Table S4
+Site 23,57.33,234.2,1.75,0.147,2.75;1.75,1.75,0.147,1.75,,,,Yes,Yes,x,ESP_036467_2375,MC-02 Diacria,False,,Dundas et al. (2021) Table S4
+Site 24,69.47,80.44,7.5,0.63,7.5,,,,,,,Yes,Yes,n,ESP_036657_2495,MC-01 Mare Boreum,False,,Dundas et al. (2021) Table S4
+Site 25,74.64,49.56,8.0,0.672,8,,,,,,,Yes,Yes,x,ESP_036658_2550,MC-01 Mare Boreum,False,,Dundas et al. (2021) Table S4
+Site 26,55.62,241.24,10.0,0.84,10,,,,,,,Yes,Yes,n,ESP_036836_2360,MC-03 Arcadia,False,,Dundas et al. (2021) Table S4
+Site 27,63.68,251.45,,,Uncertain,,,,,,,Yes,Yes,x,ESP_037086_2440,MC-03 Arcadia,False,Diameter listed as Uncertain in Table S4; excluded from excavation depth bounds,Dundas et al. (2021) Table S4
+Site 31,42.58,189.02,6.0,0.504,6,2.5,0.21,2.5,,,,Yes,Yes,x,ESP_043537_2230,MC-02 Diacria,True,,Dundas et al. (2021) Table S4
+Site 32,45.85,147.2,6.75,0.567,7.25;6.75,4.75,0.399,4.75,,,,Yes,Yes,x,ESP_045754_2260,MC-07 Cebrenia,False,,Dundas et al. (2021) Table S4
+Site 33,58.97,58.58,2.75,0.231,3.25;2.75,2.75,0.231,2.75,,,,Yes,Yes,x,ESP_045823_2390,MC-05 Ismenius Lacus,False,,Dundas et al. (2021) Table S4
+Site 34,64.38,77.59,3.5,0.294,4.5;3.5,,,,,,,Yes,Yes,x,ESP_045875_2445,MC-06 Casius,False,,Dundas et al. (2021) Table S4
+Site 35,63.95,282.39,5.0,0.42,5,,,,,,,Yes,Yes,x,ESP_045973_2440,MC-03 Arcadia,False,,Dundas et al. (2021) Table S4
+Site 36,69.35,142.2,12.0,1.008,12,,,,,,,Yes,Yes,n,ESP_046189_2495,MC-01 Mare Boreum,False,,Dundas et al. (2021) Table S4
+Site 37,41.46,48.76,48.0,4.032,48,,,,,,,Yes,Yes,x,ESP_046707_2220,MC-05 Ismenius Lacus,False,Protonilus Mensae lineated valley fill (LVF) blocky ice,Dundas et al. (2021) Table S4
+Site 38,41.91,36.42,16.0,1.344,16,,,,,,,Yes,Yes,x,ESP_046747_2220,MC-05 Ismenius Lacus,False,Protonilus Mensae lineated valley fill (LVF) blocky ice,Dundas et al. (2021) Table S4
+Site 45,52.95,50.87,7.0,0.588,7,,,,,,,Yes,Yes,n,ESP_033942_2335,MC-05 Ismenius Lacus,False,,Dundas et al. (2021) Table S4
+Site 46,46.62,171.88,6.0,0.504,6,4.0,0.336,4,,,,Yes,Yes,x,ESP_036443_2270 and ESP_036588_2270,MC-07 Cebrenia,False,,Dundas et al. (2021) Table S4
+Site 47,39.56,202.42,5.5,0.462,5.5,,,,,,,Yes,Yes,x,ESP_043853_2200,MC-02 Diacria,True,,Dundas et al. (2021) Table S4
+Site 48,47.43,112.01,6.75,0.567,8;6.75,7.0,0.588,7;6.25;4.25,0.5,0.40-0.60,2,Yes,Yes,x,ESP_063979_2280,MC-06 Casius,False,,Dundas et al. (2021) Table S4; Dundas et al. (2021) Table 1
